@@ -4,6 +4,8 @@ A desktop workspace for film projects, created by [Azamat Amanbekov](https://www
 
 ## Public beta 0.2.0-beta.2
 
+**Using the public beta?** [Support Oyan Creative on Patreon](https://www.patreon.com/OyanCreative) ($15/month) for future app releases, development updates, and filmmaking tutorials. AI provider credits are separate.
+
 > [!WARNING]
 > Test release. Windows has no verified publisher signature. The Mac builds are not notarized by Apple. Your system may block installation. Keep security protections on and wait for a signed release if blocked. Back up your projects and close other copies of the studio before upgrading.
 
